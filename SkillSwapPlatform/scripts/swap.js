@@ -1,0 +1,1 @@
+document.getElementById('swapRequests').innerHTML = '<p>No active swaps</p>';
